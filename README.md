@@ -1,5 +1,11 @@
 # Air TV Remote
 
+> **2026-12-21: replaced by [Air](https://github.com/hasanswork/air).**
+> Air Receiver (TV) and Air (phone) do remote control *and* file sending in one pair of apps.
+> Install Air Receiver on the TV in place of *Air TV Receiver* (it offers to remove the old
+> app; the two cannot run side by side, they use the same ports). The phone remote in this
+> repository keeps working against Air Receiver: pair once more with the code on the TV.
+
 A phone remote for Android TV boxes that works over Wi-Fi, so there is no Bluetooth link to drop.
 
 Two apps:
